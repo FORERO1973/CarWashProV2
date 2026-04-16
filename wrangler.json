@@ -1,0 +1,37 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "019d8952-8514-7a7c-a3f9-6b7742b799fe",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2025-06-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true
+  },
+  "upload_source_maps": true,
+  "assets": {
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "019d8952-8514-7a7c-a3f9-6b7742b799fe",
+      "database_id": "019d8952-8514-7a7c-a3f9-6b7742b799fe"
+    }
+  ],
+	  "r2_buckets": [
+	    {
+	      "binding": "R2_BUCKET",
+	      "bucket_name": "019d8952-8514-7a7c-a3f9-6b7742b799fe"
+	    }
+	  ],
+	  "services": [
+	    {
+	      "binding": "EMAILS",
+	      "service": "emails-service",
+	      "entrypoint": "EmailService",
+	      "props": {
+	        "appId": "019d8952-8514-7a7c-a3f9-6b7742b799fe"
+	      }
+	    }
+	  ]
+	}
